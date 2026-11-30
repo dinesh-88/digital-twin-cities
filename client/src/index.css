@@ -1,0 +1,7 @@
+html, body, #root { margin: 0; height: 100%; background: #05070d; font-family: system-ui, sans-serif; }
+.hud { position: absolute; top: 16px; left: 16px; display: flex; gap: 8px; align-items: center; color: #fff;
+  background: rgba(10, 16, 28, 0.75); padding: 8px 12px; border-radius: 8px; }
+.hud h1 { font-size: 16px; margin: 0 8px 0 0; }
+.hud button { background: #1e2a44; color: #fff; border: 1px solid #3a4a6a; border-radius: 6px; padding: 4px 10px; cursor: pointer; }
+.hud label { font-size: 13px; display: flex; gap: 4px; align-items: center; }
+.marker-label { color: #fff; font-size: 12px; white-space: nowrap; pointer-events: none; text-shadow: 0 0 4px #000; transform: translate(8px, -50%); }

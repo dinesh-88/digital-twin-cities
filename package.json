@@ -1,0 +1,10 @@
+{
+  "name": "digital-twin-cities",
+  "private": true,
+  "workspaces": ["shared", "client"],
+  "scripts": {
+    "dev": "npm run dev -w client",
+    "build": "npm run build -w client",
+    "test": "npm test -w shared"
+  }
+}
